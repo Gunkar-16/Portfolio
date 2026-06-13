@@ -18,8 +18,8 @@ export const projects = [
     image:
       "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200&auto=format&fit=crop",
     tags: ["Static", "Tailwind CSS", "Responsive"],
-    demoUrl: "#https://moonlightindiankitchen.netlify.app",
-    codeUrl: "#https://construction-template-demo.netlify.app",
+    demoUrl: "#https://restaurant-demotemplate.netlify.app",
+    codeUrl: "#",
   },
   {
     title: "Construction Company Website",
@@ -28,7 +28,7 @@ export const projects = [
     image:
       "https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1200&auto=format&fit=crop",
     tags: ["React", "Tailwind CSS", "SEO"],
-    demoUrl: "#",
+    demoUrl: "#https://construction-template-demo.netlify.app",
     codeUrl: "#",
   },
 ];
