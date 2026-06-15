@@ -28,7 +28,7 @@ export const projects = [
     image:
       "https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1200&auto=format&fit=crop",
     tags: ["React", "Tailwind CSS", "SEO"],
-    demoUrl: "https://construction-template-demo.netlify.app",
+    demoUrl: "https://gunkardev-construction.netlify.app",
     codeUrl: "#",
   },
 ];
